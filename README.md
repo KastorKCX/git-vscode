@@ -1,4 +1,4 @@
 # Fırat Üniversitesi Bilgisayar Programcılığı
 
-Evet! Burada kodlarımı değiştirerek daha iyi bir algoritma ve verimlilik kazanmak için oluşturuldu.
-Bu yolda öğrenim gösteren tüm arkadaşlara Allah zihin açıklığı versin.
+Evet! Burada kodlarımızı daha iyi algoritmalar geliştirmek ve verimliliği artırmak amacıyla oluşturduk.
+Bu yolda öğrenmeye ve kendini geliştirmeye çalışan tüm arkadaşlara Allah zihin açıklığı versin.
